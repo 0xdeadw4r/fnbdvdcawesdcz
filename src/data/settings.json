@@ -1,0 +1,95 @@
+﻿{
+  "heroType": "static",
+  "heroImage": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=2080&auto=format&fit=crop",
+  "carouselImages": [
+    "/uploads/747-1763887820579-136959495.jpg",
+    ""
+  ],
+  "staticMedia": {
+    "url": "/uploads/SE_PO_Orange_2025__webedit_16x9-1920x1080-1763901490813-165671505.webm",
+    "type": "video"
+  },
+  "carouselSlides": [
+    {
+      "type": "image",
+      "url": "/uploads/747-1763887820579-136959495.jpg"
+    },
+    {
+      "type": "image",
+      "url": ""
+    }
+  ],
+  "heroHeading": "Premium Digital Services & Bypass Tools.",
+  "heroSubheading": "Discover our curated collection of high-performance digital tools and bypass services. Crafted for enthusiasts who demand excellence.",
+  "primaryButtonText": "Get Started",
+  "secondaryButtonText": "Learn More",
+  "gradientOverlayColor": "#00000080",
+  "footerShopLinks": [
+    {
+      "label": "Latest Tools",
+      "url": "/shop?category=new"
+    },
+    {
+      "label": "Top Rated",
+      "url": "/shop?category=featured"
+    }
+  ],
+  "footerCompanyLinks": [
+    {
+      "label": "About Us",
+      "url": "/about"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact"
+    },
+    {
+      "label": "FAQ",
+      "url": "/faq"
+    },
+    {
+      "label": "Privacy Policy",
+      "url": "/legal"
+    }
+  ],
+  "footerSocialLinks": [
+    {
+      "platform": "facebook",
+      "url": "#"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/.p9th_corps/"
+    },
+    {
+      "platform": "twitter",
+      "url": "#"
+    }
+  ],
+  "footerAddress": "Digital Plaza, Tech District\nNew Delhi, India 110001",
+  "footerPhone": "+91 98765 43210",
+  "footerEmail": "support@.p9thcorps.com",
+  "categories": [
+    {
+      "id": "1",
+      "name": "UID Bypass",
+      "slug": "uid",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop",
+      "showOnHome": true
+    },
+    {
+      "id": "2",
+      "name": "Aimkill Keys",
+      "slug": "aimkill",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010ca68ce9?q=80&w=2070&auto=format&fit=crop",
+      "showOnHome": true
+    },
+    {
+      "id": "3",
+      "name": "New Arrivals",
+      "slug": "new",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop",
+      "showOnHome": true
+    }
+  ]
+}

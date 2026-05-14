@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: p9th-server-core
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        fromValue: YOUR_MONGODB_URI_HERE
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: PORT
+        value: 10000
+      - key: PROXY_URL
+        value: "" # Optional: Add your proxy URL here (socks5://user:pass@host:port)
+      - key: GROQ_API_KEY
+        fromValue: YOUR_GROQ_API_KEY_HERE
+    autoDeploy: true
+    healthCheckPath: /api/discord/online/stats # Use an existing lightweight API for health check

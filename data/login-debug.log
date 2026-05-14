@@ -1,0 +1,40 @@
+[2026-01-17T15:00:33.187Z] Login ERROR for deep: Cannot call `resellers.findOne()` before initial connection is complete if `bufferCommands = false`. Make sure you `await mongoose.connect()` if you have `bufferCommands = false`.
+Stack: MongooseError: Cannot call `resellers.findOne()` before initial connection is complete if `bufferCommands = false`. Make sure you `await mongoose.connect()` if you have `bufferCommands = false`.
+    at NativeCollection.<computed> [as findOne] (C:\Users\kaush\Downloads\Bypass\MergedSite\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:237:15)
+    at model.Query._findOne (C:\Users\kaush\Downloads\Bypass\MergedSite\node_modules\mongoose\lib\query.js:2710:45)
+    at model.Query.exec (C:\Users\kaush\Downloads\Bypass\MergedSite\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async C:\Users\kaush\Downloads\Bypass\MergedSite\routes\reseller.js:75:26
+DB Status: 0
+
+[2026-01-17T15:22:05.707Z] Login SUCCESS for deep
+[2026-01-17T17:10:34.224Z] Login ERROR for deep: Operation `resellers.findOne()` buffering timed out after 10000ms
+Stack: MongooseError: Operation `resellers.findOne()` buffering timed out after 10000ms
+    at Timeout.<anonymous> (C:\Users\kaush\Downloads\Bypass\MergedSite\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:187:23)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+DB Status: 0
+
+[2026-01-18T06:28:43.288Z] Login SUCCESS for deep
+[2026-01-18T06:58:43.117Z] Login SUCCESS for deep
+[2026-01-18T08:20:56.931Z] Login SUCCESS for deep
+[2026-01-18T11:05:04.927Z] Login SUCCESS for deep
+[2026-01-18T11:29:36.158Z] Login SUCCESS for deep
+[2026-01-18T11:42:13.043Z] Login SUCCESS for deep
+[2026-01-18T19:30:26.747Z] Login SUCCESS for deep
+[2026-01-18T19:30:56.420Z] Login SUCCESS for deep
+[2026-01-19T06:11:59.927Z] Login SUCCESS for deep
+[2026-01-19T06:12:36.094Z] Login SUCCESS for deep
+[2026-01-19T06:29:46.161Z] Login SUCCESS for deep
+[2026-01-19T06:31:03.153Z] Login SUCCESS for deep
+[2026-01-19T06:46:21.709Z] Login SUCCESS for deep
+[2026-01-19T06:46:36.314Z] Login SUCCESS for deep
+[2026-01-19T06:50:13.927Z] Login SUCCESS for deep
+[2026-01-19T06:51:06.044Z] Login SUCCESS for deep
+[2026-01-19T07:25:28.297Z] Login SUCCESS for deep
+[2026-01-19T08:01:55.630Z] Login SUCCESS for deep
+[2026-01-19T08:21:04.802Z] Login SUCCESS for deep
+[2026-01-19T08:50:03.276Z] Login SUCCESS for deep
+[2026-01-19T09:19:45.846Z] Login SUCCESS for deep
+[2026-01-24T06:13:43.071Z] Login SUCCESS for hari
+[2026-01-24T08:29:27.944Z] Login SUCCESS for hari

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1",
+    "name": "Elite UID Bypass",
+    "price": 100,
+    "description": "Premium UID bypass service for high-performance requirements. Includes 24/7 support and instant activation.",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop",
+    "category": "uid",
+    "features": [
+      "Instant Activation",
+      "No Logs Policy",
+      "High Speed Connection"
+    ],
+    "isFeatured": true,
+    "reviews": []
+  },
+  {
+    "id": "2",
+    "name": "Aimkill Premium Key",
+    "price": 899,
+    "description": "Unlock advanced aimkill features with our premium license key. Reliable, secure, and easy to use.",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010ca68ce9?q=80&w=2070&auto=format&fit=crop",
+    "category": "aimkill",
+    "features": [
+      "Secure License",
+      "Regular Updates",
+      "Cross-Platform Support"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "3",
+    "name": "Standard UID Bypass",
+    "price": 49,
+    "description": "Affordable UID bypass solution for standard users. Quick setup and reliable performance.",
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop",
+    "category": "uid",
+    "features": [
+      "Quick Setup",
+      "Stable Connection",
+      "Email Support"
+    ],
+    "isNew": true
+  },
+  {
+    "id": "4",
+    "name": "Aimkill Trial Key",
+    "price": 99,
+    "description": "Test our aimkill services with a 24-hour trial key. Full access to all premium features.",
+    "image": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?q=80&w=2070&auto=format&fit=crop",
+    "category": "aimkill",
+    "features": [
+      "24-Hour Access",
+      "Full Features",
+      "Instant Delivery"
+    ],
+    "reviews": []
+  }
+]
